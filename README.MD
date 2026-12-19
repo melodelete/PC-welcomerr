@@ -1,5 +1,5 @@
 ### PC Welcomer
-A channel welcomer for Hack Club Slack
+A personal channel welcomer for Hack Club Slack
 
 Features: 
 - Meow = mrrp
