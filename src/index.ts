@@ -26,11 +26,11 @@ app.message("lemon", async ({ message, say }) => {
     message.subtype === 'file_share' ||
     message.subtype === 'thread_broadcast'
   ) {
-    const response = await({
-  name: 'fear',
-  timestamp: '1728000000.123456',
-  channel: process.env.CHANNEL_ID ,
-  });
+    await app.client.reactions.add({
+      name: "fear",
+      channel: message.channel,
+      timestamp: message.ts,
+    });
   }
 });
 app.logger.info("⚡️ PC Welcomer app is running!");
