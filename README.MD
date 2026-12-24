@@ -1,4 +1,5 @@
 ### PC Welcomer
+## Made For Hack Club Advent
 A personal channel welcomer for Hack Club Slack
 
 Features: 

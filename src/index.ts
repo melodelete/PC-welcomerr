@@ -3,9 +3,16 @@ import { config } from "dotenv";
 
 config();
 
-const app = new App({ 
-    token: process.env.SLACK_BOT_TOKEN,
-    signingSecret: process.env.SLACK_SIGNING_SECRET,
+const token = process.env.SLACK_BOT_TOKEN;
+const signingSecret = process.env.SLACK_SIGNING_SECRET;
+
+if (!token || !signingSecret) {
+    throw new Error("SLACK_BOT_TOKEN and SLACK_SIGNING_SECRET must be set");
+}
+
+const app = new App({
+    token,
+    signingSecret,
 });
 (async () => {
 app.event("member_joined_channel", async ({ event, say  }) => {
